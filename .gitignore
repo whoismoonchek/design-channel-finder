@@ -1,0 +1,20 @@
+# Personal data: the API key, found contacts, your own phrases. Never commit these
+/data/
+/results/
+/already-contacted/
+/phrases/*
+!/phrases/example.csv
+*.xlsx
+*.xlsm
+.env
+
+# Python, editors and OS
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
