@@ -1,4 +1,4 @@
-![design-channel-finder](docs/images/banner.svg)
+![design-channel-finder](docs/images/banner.webp)
 
 English | [Русский](README.ru.md)
 
